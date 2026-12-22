@@ -1,1 +1,94 @@
+{
+  "intro": "",
+  "landingVideo": "",
+  "landingImage": "",
+  "headshot": "",
+  "bio": [
+    "",
+    "",
+    ""
+  ],
+  "photosIntro": "",
+  "categories": [
+    {
+      "name": "",
+      "photos": [
+        { "file": "", "caption": "" },
+        { "file": "", "caption": "" },
+        { "file": "", "caption": "" },
+        { "file": "", "caption": "" }
+      ]
+    },
+    {
+      "name": "",
+      "photos": [
+        { "file": "", "caption": "" },
+        { "file": "", "caption": "" },
+        { "file": "", "caption": "" },
+        { "file": "", "caption": "" }
+      ]
+    },
+    {
+      "name": "",
+      "photos": [
+        { "file": "", "caption": "" },
+        { "file": "", "caption": "" },
+        { "file": "", "caption": "" },
+        { "file": "", "caption": "" }
+      ]
+    },
+    {
+      "name": "",
+      "photos": [
+        { "file": "", "caption": "" },
+        { "file": "", "caption": "" },
+        { "file": "", "caption": "" },
+        { "file": "", "caption": "" }
+      ]
+    }
+  ],
+  "videoIntro": "",
+  "videos": [
+    {
+      "title": "",
+      "description": "",
+      "link": "",
+      "file": "",
+      "image": ""
+    },
+    {
+      "title": "",
+      "description": "",
+      "link": "",
+      "file": "",
+      "image": ""
+    },
+    {
+      "title": "",
+      "description": "",
+      "link": "",
+      "file": "",
+      "image": ""
+    },
+    {
+      "title": "",
+      "description": "",
+      "link": "",
+      "file": "",
+      "image": ""
+    },
+    {
+      "title": "",
+      "description": "",
+      "link": "",
+      "file": "",
+      "image": ""
+    }
+  ],
+  "contactIntro": "",
+  "interestQuestion": "",
+  "projectQuestion": "",
+  "thankYou": "",
+  "formAddress": ""
+}
 
