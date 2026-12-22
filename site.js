@@ -1,5 +1,5 @@
-const ART = 'PLACEHOLDER FOR ALYSSAS AMAZING ART';
-const NEED = "(Need Alyssa's words)";
+const ART = 'PLACEHOLDER FOR YOUR AMAZING ART';
+const NEED = '(Need your words)';
 const SIGNATURE = 'M4 42C60 22 120 50 170 40C216 31 234 5 217 5C199 5 201 44 242 42C300 39 344 46 396 22';
 const FLICK = 'M4 30C60 14 130 38 200 28C270 19 340 36 396 8';
 
@@ -10,7 +10,7 @@ const safe = t => String(t).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';
 
 const pen = d => `<svg class="pen" viewBox="0 0 400 54" aria-hidden="true"><path pathLength="1" d="${d}"/></svg>`;
 const hold = note => `<div class="hold">${ART}<small>(${note})</small></div>`;
-const words = (text, label) => text ? safe(text) : `<span class="need">PLACEHOLDER FOR ${label} <em>${NEED}</em></span>`;
+const words = (text, label) => text ? safe(text) : `<span class="need">PLACEHOLDER FOR YOUR ${label} <em>${NEED}</em></span>`;
 const list = (items, count) => items && items.length ? items : Array.from({ length: count }, () => ({}));
 
 function videoTag(file, image) {
@@ -42,9 +42,9 @@ function fillHome(c) {
   landing.innerHTML = c.landingVideo ? videoTag(c.landingVideo, c.landingImage) : hold('Video');
   one('[data-headshot]').innerHTML = c.headshot
     ? `<img src="${safe(c.headshot)}" alt="Alyssa Natalia">`
-    : '<div class="hold">PLACEHOLDER FOR ALYSSA<small>(Headshot)</small></div>';
+    : '<div class="hold">PLACEHOLDER FOR YOU<small>(Your headshot)</small></div>';
   const bio = c.bio && c.bio.some(Boolean) ? c.bio.filter(Boolean) : null;
-  const parts = ['BIO: WHO SHE IS', 'BIO: WHAT SHE MAKES AND WHERE IT HAS BEEN SEEN', 'BIO: WHAT IT IS LIKE TO WORK WITH HER'];
+  const parts = ['BIO: WHO YOU ARE', 'BIO: WHAT YOU MAKE AND WHERE IT HAS BEEN SEEN', 'BIO: WHAT IT IS LIKE TO WORK WITH YOU'];
   one('[data-bio]').innerHTML = bio
     ? bio.map(p => `<p>${safe(p)}</p>`).join('')
     : parts.map(p => `<p>${words('', p)}</p>`).join('');
