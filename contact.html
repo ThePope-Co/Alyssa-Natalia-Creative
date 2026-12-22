@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Contact | Alyssa Natalia Creative</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Righteous&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="contact">
+<div class="backdrop shade"></div>
+
+<header class="bar">
+  <a class="mark" href="index.html"><img src="logo.svg" alt="Alyssa Natalia Creative" width="98" height="56"></a>
+  <nav aria-label="Main">
+    <a class="link" href="photos.html">Photos</a>
+    <a class="link" href="video.html">Video</a>
+    <a class="link" href="contact.html" aria-current="page">Contact</a>
+  </nav>
+</header>
+
+<div class="backdrop marble"></div>
+<main>
+  <h1>Contact</h1>
+  <p class="lead" data-words="contactIntro" data-label="CONTACT WELCOME"></p>
+  <form id="form" novalidate>
+    <fieldset>
+      <legend data-words="interestQuestion" data-draft="What are you interested in?"></legend>
+      <div class="pick">
+        <label><input type="checkbox" id="want-photos" name="interest" value="Photos">Photos</label>
+        <label><input type="checkbox" id="want-videos" name="interest" value="Videos">Videos</label>
+      </div>
+    </fieldset>
+    <div class="two">
+      <div class="field"><label for="who">Name</label><input id="who" name="name" autocomplete="name"></div>
+      <div class="field"><label for="mail">Email</label><input id="mail" name="email" type="email" autocomplete="email"></div>
+    </div>
+    <div class="field"><label for="project" data-words="projectQuestion" data-draft="Tell me about your project"></label><textarea id="project" name="project"></textarea></div>
+    <p id="note" role="alert"></p>
+    <button class="send">Send</button>
+  </form>
+</main>
+
+<script src="site.js"></script>
+</body>
+</html>
